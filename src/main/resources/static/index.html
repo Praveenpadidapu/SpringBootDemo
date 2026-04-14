@@ -3,21 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Premium User Card</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Card</h2>
+
+<div class="main">
+    <h2>✨ User Profile</h2>
+
     <button onclick="showRandomUser()">Show Random User</button>
 
     <div class="card">
-    <img id="userImage" src="john_doe.png" alt="Avatar" >
-    <div class="container">
-        <h4 id="userName">John Doe</h4>
-        <p id="userDesignation">Architect & Engineer</p> 
-    </div>
-    </div>
+        <div class="avatar">
+            <img id="userImage" src="https://via.placeholder.com/150" alt="User">
+        </div>
 
-    <script src="script.js"></script>
+        <div class="info">
+            <h3 id="userName">Click Button</h3>
+            <p id="userDesignation">To Load User</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
 </body>
 </html>
